@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio · Creative Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursor-follower"></div>
+    <div class="noise"></div>
+
+    <div class="loader" id="loader">
+        <div class="loader-inner">
+            <span class="loader-count" id="loader-count">0</span>
+            <div class="loader-bar"><div class="loader-progress" id="loader-progress"></div></div>
+        </div>
+    </div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-inner">
+            <div class="logo"><span class="logo-dot"></span><span>FOLIO</span></div>
+            <div class="nav-center">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+            </div>
+            <div class="nav-right">
+                <a href="/cdn-cgi/l/email-protection#d8a1b7adaa98bdb5b9b1b4f6bbb7b5" class="nav-cta">Contact <i class="fa-solid fa-arrow-up-right"></i></a>
+                <button class="burger" id="burger" aria-label="menu"><span></span><span></span></button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-menu-bg"></div>
+        <ul>
+            <li><a href="#home" class="mobile-link">Home <span>01</span></a></li>
+            <li><a href="#about" class="mobile-link">About <span>02</span></a></li>
+            <li><a href="#skills" class="mobile-link">Skills <span>03</span></a></li>
+            <li><a href="#projects" class="mobile-link">Projects <span>04</span></a></li>
+        </ul>
+        <div class="mobile-footer">
+            <a href="#">Instagram</a>
+            <a href="#">Telegram</a>
+        </div>
+    </div>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <div class="hero-orb orb-1"></div>
+            <div class="hero-orb orb-2"></div>
+            <div class="grid-lines"></div>
+        </div>
+        <div class="hero-layout">
+            <div class="hero-left">
+                <div class="hero-badge" data-reveal>
+                    <span class="badge-dot"></span>
+                    Available for new projects · 2026
+                </div>
+                <h1 class="hero-title" data-reveal>
+                    <div class="title-line"><span>Crafting</span></div>
+                    <div class="title-line accent-line"><span>digital</span></div>
+                    <div class="title-line"><span>aesthetics</span></div>
+                </h1>
+                <p class="hero-desc" data-reveal>
+                    Web developer &amp; designer. Building interfaces<br>
+                    at the intersection of code and artistry.
+                </p>
+                <div class="hero-actions" data-reveal>
+                    <a href="#projects" class="btn-primary">
+                        <span>View Work</span>
+                        <div class="btn-icon"><i class="fa-solid fa-arrow-right"></i></div>
+                    </a>
+                    <a href="#about" class="btn-ghost">About me</a>
+                </div>
+            </div>
+
+            <div class="hero-right" data-reveal>
+                <div class="flip-card" id="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <div class="img-glow"></div>
+                            <img src="mannequin-male.png" alt="Male Mannequin" class="hero-img">
+                            <div class="img-tag tag-1"><i class="fa-brands fa-figma"></i> Figma Design</div>
+                            <div class="img-tag tag-2"><i class="fa-brands fa-react"></i> React Dev</div>
+                        </div>
+                        <div class="flip-card-back">
+                            <div class="img-glow"></div>
+                            <img src="mannequin-female.png" alt="Female Mannequin" class="hero-img">
+                            <div class="img-tag tag-1"><i class="fa-solid fa-palette"></i> UI Design</div>
+                            <div class="img-tag tag-2"><i class="fa-solid fa-wand-magic-sparkles"></i> Creative</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-scroll" data-reveal>
+            <div class="scroll-line"></div>
+            <span>Scroll down</span>
+        </div>
+
+        <div class="marquee-wrap">
+            <div class="marquee-track">
+                <span>Web Development</span><span class="dot">·</span>
+                <span>UI/UX Design</span><span class="dot">·</span>
+                <span>React &amp; Vite</span><span class="dot">·</span>
+                <span>Figma</span><span class="dot">·</span>
+                <span>Motion Design</span><span class="dot">·</span>
+                <span>Web Development</span><span class="dot">·</span>
+                <span>UI/UX Design</span><span class="dot">·</span>
+                <span>React &amp; Vite</span><span class="dot">·</span>
+                <span>Figma</span><span class="dot">·</span>
+                <span>Motion Design</span><span class="dot">·</span>
+                <span>Web Development</span><span class="dot">·</span>
+                <span>UI/UX Design</span><span class="dot">·</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about section-pad">
+        <div class="container">
+            <div class="section-label" data-reveal><span>02</span> About</div>
+            <div class="about-grid">
+                <div class="about-left" data-reveal>
+                    <h2 class="section-title">Developer<br>with a<br><em>designer's soul</em></h2>
+                </div>
+                <div class="about-right" data-reveal>
+                    <p class="about-text">I specialize in building modern web interfaces and thoughtful design. My goal is to find the balance between technical complexity and visual simplicity.</p>
+                    <p class="about-text">Every project is an opportunity to create something that works flawlessly and looks stunning.</p>
+                    <div class="about-stats">
+                        <div class="stat" data-reveal><div class="stat-num" data-count="25">0</div><div class="stat-label">Projects</div></div>
+                        <div class="stat" data-reveal><div class="stat-num" data-count="3">0</div><div class="stat-label">Years Exp.</div></div>
+                        <div class="stat" data-reveal><div class="stat-num" data-count="100">0</div><div class="stat-label">% Quality</div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="skills section-pad">
+        <div class="container">
+            <div class="section-label" data-reveal><span>03</span> Technologies</div>
+            <h2 class="section-title" data-reveal>My Stack</h2>
+            <div class="skills-list">
+                <div class="skill-item" data-reveal>
+                    <div class="skill-icon"><i class="fa-brands fa-react"></i></div>
+                    <div class="skill-info"><h3>React &amp; Vite</h3><p>Component-driven, fast development</p></div>
+                    <div class="skill-bar"><div class="skill-fill" data-pct="92"></div></div>
+                </div>
+                <div class="skill-item" data-reveal>
+                    <div class="skill-icon"><i class="fa-brands fa-js"></i></div>
+                    <div class="skill-info"><h3>JavaScript ES6+</h3><p>Modern JS, async patterns, architecture</p></div>
+                    <div class="skill-bar"><div class="skill-fill" data-pct="88"></div></div>
+                </div>
+                <div class="skill-item" data-reveal>
+                    <div class="skill-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                    <div class="skill-info"><h3>CSS &amp; Tailwind</h3><p>Animations, responsive design, modern UI</p></div>
+                    <div class="skill-bar"><div class="skill-fill" data-pct="95"></div></div>
+                </div>
+                <div class="skill-item" data-reveal>
+                    <div class="skill-icon"><i class="fa-brands fa-figma"></i></div>
+                    <div class="skill-info"><h3>Figma Design</h3><p>UI/UX, prototyping, design systems</p></div>
+                    <div class="skill-bar"><div class="skill-fill" data-pct="85"></div></div>
+                </div>
+                <div class="skill-item" data-reveal>
+                    <div class="skill-icon"><i class="fa-brands fa-github"></i></div>
+                    <div class="skill-info"><h3>Git &amp; Workflow</h3><p>Version control, CI/CD, team collaboration</p></div>
+                    <div class="skill-bar"><div class="skill-fill" data-pct="80"></div></div>
+                </div>
+                <div class="skill-item" data-reveal>
+                    <div class="skill-icon"><i class="fa-solid fa-database"></i></div>
+                    <div class="skill-info"><h3>Backend Logic</h3><p>API integrations, Node.js, databases</p></div>
+                    <div class="skill-bar"><div class="skill-fill" data-pct="70"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="projects section-pad">
+        <div class="container">
+            <div class="section-label" data-reveal><span>04</span> Projects</div>
+            <h2 class="section-title" data-reveal>Selected<br>Works</h2>
+            <div class="projects-grid">
+                <div class="project-card card-dark" data-reveal>
+                    <div class="card-header">
+                        <span class="card-num">01</span>
+                        <div class="card-tags"><span>Python</span><span>API</span></div>
+                    </div>
+                    <div class="card-body">
+                        <h3>Telegram Bot</h3>
+                        <p>Complex logic, process automation and third-party API integration. Smart bot with command system.</p>
+                    </div>
+                    <div class="card-footer"><a href="#" class="card-link">View Project <i class="fa-solid fa-arrow-up-right"></i></a></div>
+                    <div class="card-glow"></div>
+                </div>
+                <div class="project-card card-light" data-reveal>
+                    <div class="card-header">
+                        <span class="card-num">02</span>
+                        <div class="card-tags"><span>Figma</span><span>Brand</span></div>
+                    </div>
+                    <div class="card-body">
+                        <h3>General Design</h3>
+                        <p>Visual content, typography and branding for digital platforms. End-to-end design systems.</p>
+                    </div>
+                    <div class="card-footer"><a href="#" class="card-link dark">View Project <i class="fa-solid fa-arrow-up-right"></i></a></div>
+                </div>
+                <div class="project-card card-black" data-reveal>
+                    <div class="card-header">
+                        <span class="card-num">03</span>
+                        <div class="card-tags"><span>React</span><span>Node</span></div>
+                    </div>
+                    <div class="card-body">
+                        <h3>Web App</h3>
+                        <p>Responsive interfaces with high load speed and optimized user experience from start to finish.</p>
+                    </div>
+                    <div class="card-footer"><a href="#" class="card-link">View Project <i class="fa-solid fa-arrow-up-right"></i></a></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer" id="contact">
+        <div class="footer-inner">
+            <div class="footer-orb"></div>
+            <div class="container">
+                <div class="footer-cta" data-reveal>
+                    <p class="footer-eyebrow">Have a project in mind?</p>
+                    <h2 class="footer-title">Let's work<br><em>together</em></h2>
+                    <p class="footer-sub">I'm open to new ideas, collaborations and freelance work. Drop me a message — I respond within 24 hours.</p>
+                    <div class="footer-actions">
+                        <a href="/cdn-cgi/l/email-protection#50293f252210353d31393c7e333f3d" class="footer-btn-main">
+                            <i class="fa-solid fa-envelope"></i>
+                            Write to me
+                        </a>
+                        <a href="https://t.me/yourusername" class="footer-btn-ghost" target="_blank">
+                            <i class="fa-brands fa-telegram"></i>
+                            Telegram
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-bottom" data-reveal>
+                    <div class="footer-logo">FOLIO<span>.</span></div>
+                    <div class="footer-socials">
+                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                        <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                    <p class="footer-copy">© 2026 · Digital Design &amp; Code</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="app.js"></script>
+</body>
+</html>
+            
